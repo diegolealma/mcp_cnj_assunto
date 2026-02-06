@@ -74,6 +74,12 @@ CNJ (dados públicos)
 
 ---
 
+## ⬇️ Clonando o Repositório
+
+
+git clone https://github.com/diegolealma/mcp_cnj_assunto.git
+cd mcp_cnj_assunto
+
 ## 🐍 Criação do Ambiente Virtual
 
 ### Windows
